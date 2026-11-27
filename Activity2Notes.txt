@@ -1,0 +1,14 @@
+Use these test cases:
+Test Case	Expected Result
+POST with empty FullName	400 Bad Request
+POST with invalid email	400 Bad Request
+POST with duplicate email	400 Bad Request
+GET existing user ID	200 OK
+GET non-existent user ID	404 Not Found
+PUT non-existent ID	404 Not Found
+DELETE non-existent ID	404 Not Found
+POST valid user	201 Created
+PUT valid update	200 OK
+
+Step 5: Example Activity Summary
+Microsoft Copilot was used to analyse the User Management API and identify validation, error-handling, and scalability issues. Copilot highlighted that the API only checked for empty values and did not validate email formats. Additional improvements included preventing duplicate email addresses, handling null values safely, and implementing try-catch blocks to prevent unhandled exceptions. Pagination was also suggested for the GET /api/users endpoint to improve performance as the dataset grows. After applying these fixes, testing confirmed that invalid inputs returned appropriate error responses, non-existent users returned 404 status codes, and valid requests completed successfully. Copilot streamlined the debugging process by quickly identifying common API reliability and maintainability issues and suggesting code improvements.

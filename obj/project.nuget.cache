@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yp33mEdlEWA=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ooich\\MEGA\\MEGAsync Cloud\\SharedUbuntu\\LearnCS\\UserManagementAPI\\UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ooich\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0\\microsoft.aspnetcore.openapi.11.0.0.nupkg.sha512",
+    "C:\\Users\\ooich\\.nuget\\packages\\microsoft.openapi\\3.11.0\\microsoft.openapi.3.11.0.nupkg.sha512"
+  ],
+  "logs": []
+}
